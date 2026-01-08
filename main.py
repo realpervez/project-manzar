@@ -13,7 +13,7 @@ from tqdm import tqdm
 
 # --- CONFIGURATION ---
 # ⚠️ REPLACE WITH YOUR ACTUAL KEY
-GOOGLE_MAPS_API_KEY = "AIzaSyDRjfcY0oQ51497QeuIhaGtdBXRHqszIo0" 
+GOOGLE_MAPS_API_KEY = "ENTER YOUR KEY HERE" 
 OUTPUT_DIR = 'output/'
 # ---------------------
 
